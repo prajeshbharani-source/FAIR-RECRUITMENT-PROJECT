@@ -4,7 +4,7 @@
 
 ## Project Title
 
-**Towards Bias-Free Resume Screening via Adversarial Contrastive Adapter Tuning: Extending to Robust Sentence Representations**
+**FairHire AI: A Bias-Aware Resume Screening System Using Adversarial Learning and RoBERTa**
 
 > Base paper title: *"Towards bias-free recruitment: Adversarial contrastive tuning for LLM-based resume screening"* (Wu et al., 2026)
 > Our extension: Replaces all-MiniLM-L6-v2 with all-roberta-large-v1 + attention-pooling head to achieve higher accuracy while maintaining superior fairness.
