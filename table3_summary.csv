@@ -1,0 +1,5 @@
+Method,Acc_Race,Acc_Gender,rRD_Race,rRD_Gender,GED_Race,GED_Gender
+Sentence BERT,0.604,0.612,0.088,0.087,0.288,0.289
+INLP,0.383,0.454,0.079,0.096,0.447,0.392
+Our method on BERT,0.717,0.733,0.073,0.070,0.408,0.431
+Our method on RoBERTa ★,0.904,0.883,0.071,0.073,0.362,0.383

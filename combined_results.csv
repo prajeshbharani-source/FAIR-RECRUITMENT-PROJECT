@@ -1,0 +1,9 @@
+attribute,method,mean_rRD,mean_GED,mean_acc@10,mean_acc@20,mean_acc@30
+gender,our_minilm,0.0698,0.4312,0.7333,0.7021,0.6681
+gender,our_roberta,0.0728,0.3825,0.8833,0.8771,0.8694
+gender,inlp,0.0961,0.3919,0.4542,,
+gender,sbert,0.0867,0.2894,0.6125,,
+race,our_minilm,0.0733,0.4082,0.7167,0.7083,0.6806
+race,our_roberta,0.0714,0.3622,0.9042,0.8979,0.8847
+race,inlp,0.0786,0.4473,0.3833,,
+race,sbert,0.0881,0.2882,0.6042,,
