@@ -1,4 +1,4 @@
-# Towards Bias-Free Resume Screening via Adversarial Contrastive Adapter Tuning: Extending to Robust Sentence Representations
+# FairHire AI: A Bias-Aware Resume Screening System Using Adversarial Learning and RoBERTa
 
 ---
 
